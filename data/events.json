@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-12-12",
   "scope": "Europe",
   "note": "Catalogue européen 2026–2027 non exhaustif, fondé sur les dates publiées. Les éditions sans dates confirmées sont suivies séparément et ne figurent pas dans l’agenda.",
   "events": [
@@ -1261,6 +1261,28 @@
       "source_url": "https://japanmangawave.com/",
       "verified_at": "2026-11-19",
       "location_country": "France"
+    },
+    {
+      "id": "sf-connexion-colmar-2027",
+      "title": "SF Connexion 15 — Colmar 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-07",
+      "location_city": "Colmar",
+      "location_country": "France",
+      "location_name": "Parc des Expositions de Colmar",
+      "location_address": "Avenue de la Foire aux Vins, 68000 Colmar",
+      "description": "Convention de science-fiction et de fantastique avec conférences, projections et exposants. Stargate Fusion et Stargate OffWorld annoncent un stand commun autour de #SaveStargate.",
+      "price": "Adulte : 14 € la journée, 26 € le week-end. Enfant (6–14 ans) : 9 € la journée, 16 € le week-end. Gratuit avant 6 ans.",
+      "organizer": "Le 68ème Impérial",
+      "website": "https://www.sf-connexion.fr/",
+      "source_url": "https://www.colmar-expo.fr/evenement/sf-connexion-2/",
+      "verified_at": "2026-12-12",
+      "ticket_url": "https://www.sf-connexion.fr/billetterie"
     },
     {
       "id": "geeklife-rouen-2027",
