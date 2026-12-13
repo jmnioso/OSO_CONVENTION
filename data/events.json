@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "scope": "Europe",
   "note": "Catalogue européen 2026–2027 non exhaustif, fondé sur les dates publiées. Les éditions sans dates confirmées sont suivies séparément et ne figurent pas dans l’agenda.",
   "events": [
@@ -1214,6 +1214,26 @@
       "verified_at": "2026-11-19"
     },
     {
+      "id": "angouleme-bd-2027",
+      "title": "Angoulême · Bande Dessinée 2027",
+      "category": "geek",
+      "tags": [
+        "geek"
+      ],
+      "date_start": "2027-01-28",
+      "date_end": "2027-01-31",
+      "location_city": "Angoulême",
+      "location_country": "France",
+      "location_name": "Centre-ville",
+      "location_address": "",
+      "description": "Festival de bande dessinée : expositions, rencontres, dédicaces et animations dans la ville.",
+      "price": "Voir le site officiel",
+      "organizer": "M:BD",
+      "website": "https://www.angouleme-bandedessinee.com/",
+      "source_url": "https://www.angouleme-bandedessinee.com/",
+      "verified_at": "2026-12-13"
+    },
+    {
       "id": "geeklife-limoges-2027",
       "title": "Geek Life Limoges 2027",
       "category": "geek",
@@ -1285,6 +1305,49 @@
       "ticket_url": "https://www.sf-connexion.fr/billetterie"
     },
     {
+      "id": "geek-days-rennes-2027",
+      "title": "Geek Days Rennes 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-07",
+      "location_city": "Bruz",
+      "location_country": "France",
+      "location_name": "Parc Expo Rennes Aéroport",
+      "location_address": "",
+      "description": "Salon de pop culture avec manga, jeux vidéo, cosplay et rencontres.",
+      "price": "Voir le site officiel",
+      "organizer": "GL events Exhibitions",
+      "website": "https://www.geek-days.com/e/rennes",
+      "source_url": "https://www.geek-days.com/e/rennes",
+      "verified_at": "2026-12-13",
+      "ticket_url": "https://www.geek-days.com/e/rennes"
+    },
+    {
+      "id": "japan-impact-2027",
+      "title": "Japan Impact 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-02-12",
+      "date_end": "2027-02-14",
+      "location_city": "Lausanne",
+      "location_country": "Suisse",
+      "location_name": "Campus de l’EPFL",
+      "location_address": "",
+      "description": "Festival de culture japonaise sur le thème du cyberpunk et de la technologie. La soirée Japan Impact Crépuscule ouvre le festival le vendredi.",
+      "price": "Voir le site officiel",
+      "organizer": "PolyJapan",
+      "website": "https://japan-impact.ch/fr/",
+      "source_url": "https://japan-impact.ch/fr/info/",
+      "verified_at": "2026-12-13"
+    },
+    {
       "id": "geeklife-rouen-2027",
       "title": "Geek Life Rouen 2027",
       "category": "geek",
@@ -1346,19 +1409,20 @@
       "location_city": "Le Grand-Quevilly",
       "location_country": "France",
       "location_name": "Parc Expo de Rouen",
-      "location_address": "",
-      "description": "Neuvième édition du salon médiéval et fantastique de Rouen.",
-      "price": "Plein tarif : 9,50 € sur place / 8,50 € en ligne ; pass 2 jours : 13 € (hors éventuels frais)",
+      "location_address": "48 avenue des Canadiens, 76120 Le Grand-Quevilly",
+      "description": "9e édition du salon médiéval et fantastique de Rouen, consacrée à l’épopée des Normands, de Rollon à Guillaume le Conquérant. Marché artisanal, spectacles, concerts et tournois.",
+      "price": "Plein tarif : 8,50 € en ligne ou 9,50 € sur place. Pass 2 jours : 13 €. Entrée costumée 1 jour : 6,50 €.",
       "organizer": "Fédération Française Médiévale",
       "website": "https://www.federation-francaise-medievale.fr/normannia",
       "source_url": "https://www.federation-francaise-medievale.fr/normannia",
-      "verified_at": "2026-11-19",
+      "verified_at": "2026-12-13",
       "image": {
         "url": "https://static.wixstatic.com/media/eb7bfc_23cb6366dfe74b9f83571ad08a8864f4~mv2.png/v1/fill/w_448,h_633,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%C2%B0%C2%B000AAB.png",
         "source_url": "https://www.federation-francaise-medievale.fr/normannia",
         "credit": "Fédération Française Médiévale",
         "alt": "Affiche Normannia 2027"
-      }
+      },
+      "ticket_url": "https://ticketevent.fr/nor27/public-1"
     },
     {
       "id": "german-rookie-con-2027",
@@ -1466,6 +1530,28 @@
       "guests_complete": false
     },
     {
+      "id": "made-in-asia-bruxelles-printemps-2027",
+      "title": "Made in Asia Bruxelles (printemps) 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-03-05",
+      "date_end": "2027-03-07",
+      "location_city": "Bruxelles",
+      "location_country": "Belgique",
+      "location_name": "Brussels Expo",
+      "location_address": "",
+      "description": "Festival de culture pop asiatique avec manga, cosplay, jeux vidéo et invités.",
+      "price": "Voir le site officiel",
+      "organizer": "Easyfairs",
+      "website": "https://www.madeinasia.be/fr/edition/made-in-asia-spring-2027/",
+      "source_url": "https://www.madeinasia.be/fr/edition/made-in-asia-spring-2027/",
+      "verified_at": "2026-12-13",
+      "ticket_url": "https://www.madeinasia.be/fr/tickets/"
+    },
+    {
       "id": "salvatore-con-2027",
       "title": "Salvatore Con 2027",
       "category": "rencontre-acteur",
@@ -1514,13 +1600,13 @@
       "location_city": "Chassieu",
       "location_country": "France",
       "location_name": "Eurexpo Lyon",
-      "location_address": "",
-      "description": "Festival de l’imaginaire, fantasy et costumes.",
+      "location_address": "Boulevard de l’Europe, 69680 Chassieu",
+      "description": "Festival de l’imaginaire à la Cité des 1000 Dragons, avec spectacles, concerts, artisans et costumes.",
       "price": "Voir le site officiel",
       "organizer": "Yggdrasil",
       "website": "https://www.indoor.festyggdrasil.fr/",
       "source_url": "https://www.indoor.festyggdrasil.fr/",
-      "verified_at": "2026-11-19"
+      "verified_at": "2026-12-13"
     },
     {
       "id": "jmw-la-roche-sur-foron-2027",
@@ -1542,6 +1628,27 @@
       "source_url": "https://japanmangawave.com/",
       "verified_at": "2026-11-19",
       "location_country": "France"
+    },
+    {
+      "id": "manga-comic-con-leipzig-2027",
+      "title": "Manga Comic Con Leipzig 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-03-18",
+      "date_end": "2027-03-21",
+      "location_city": "Leipzig",
+      "location_country": "Allemagne",
+      "location_name": "Leipziger Messe",
+      "location_address": "",
+      "description": "Convention manga, anime, cosplay et jeux vidéo, organisée en parallèle de la Foire du livre de Leipzig.",
+      "price": "Voir le site officiel",
+      "organizer": "Leipziger Messe",
+      "website": "https://www.manga-comic-con.de/en/",
+      "source_url": "https://www.manga-comic-con.de/en/visit/information-for-visitors/",
+      "verified_at": "2026-12-13"
     },
     {
       "id": "geeklife-brest-2027",
@@ -1570,6 +1677,27 @@
         "alt": "Public du festival Geek Life — photographie d’ambiance",
         "kind": "ambiance"
       }
+    },
+    {
+      "id": "paris-manga-printemps-2027",
+      "title": "Paris Manga & Sci-Fi Show by TGS (printemps) 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-03-20",
+      "date_end": "2027-03-21",
+      "location_city": "Villepinte",
+      "location_country": "France",
+      "location_name": "Parc des Expositions Paris-Nord Villepinte",
+      "location_address": "",
+      "description": "Salon de pop culture avec manga, cosplay, science-fiction, jeux vidéo et rencontres.",
+      "price": "Tarifs annoncés par Viparis : samedi 22 €, dimanche 20 €, pass 2 jours 35 €.",
+      "organizer": "TGS Événements",
+      "website": "https://www.parismanga.fr/",
+      "source_url": "https://explore.viparis.com/en/news-events/events/paris-manga-et-sci-fi-show-by-tgs",
+      "verified_at": "2026-12-13"
     },
     {
       "id": "polymanga-2027",
@@ -1648,12 +1776,13 @@
       "location_name": "Parc des Expositions d’Angers",
       "location_address": "",
       "description": "Jeux vidéo et cosplay autour du thème « Odyssées dans l’espace ».",
-      "price": "Voir le site officiel",
+      "price": "Prévente adulte jusqu’au 31 mars : 16 € la journée, 25 € les 2 jours.",
       "organizer": "",
       "website": "https://angersgeekfest.com/",
       "source_url": "https://angersgeekfest.com/",
-      "verified_at": "2026-11-19",
-      "location_country": "France"
+      "verified_at": "2026-12-13",
+      "location_country": "France",
+      "ticket_url": "https://angersgeekfest.com/billetterie"
     },
     {
       "id": "facts-belgian-comic-con-2027",
@@ -1675,6 +1804,26 @@
       "website": "https://www.facts.be/en/",
       "source_url": "https://www.facts.be/en/",
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "gones-games-2027",
+      "title": "Gones Games 2027",
+      "category": "geek",
+      "tags": [
+        "geek"
+      ],
+      "date_start": "2027-04-03",
+      "date_end": "2027-04-04",
+      "location_city": "Chassieu",
+      "location_country": "France",
+      "location_name": "Eurexpo Lyon",
+      "location_address": "Boulevard de l’Europe, 69680 Chassieu",
+      "description": "Salon du jeu vidéo et de l’esport à la Foire de Lyon, avec animations, compétitions et rétrogaming.",
+      "price": "Voir le site officiel",
+      "organizer": "Foire de Lyon",
+      "website": "https://www.foiredelyon.com/content/gones-games",
+      "source_url": "https://www.foiredelyon.com/content/gones-games",
+      "verified_at": "2026-12-13"
     },
     {
       "id": "comic-con-france-2027",
@@ -1840,6 +1989,48 @@
       "website": "https://www.spectaculum.de/?lan=english",
       "source_url": "https://www.spectaculum.de/?lan=english",
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "japan-touch-haru-geek-touch-2027",
+      "title": "Japan Touch Haru & Geek Touch 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-04-24",
+      "date_end": "2027-04-25",
+      "location_city": "Chassieu",
+      "location_country": "France",
+      "location_name": "Eurexpo Lyon",
+      "location_address": "Boulevard de l’Europe, 69680 Chassieu",
+      "description": "Salon de printemps dédié à la culture japonaise et geek : manga, cosplay, jeux vidéo, ateliers et spectacles.",
+      "price": "Voir le site officiel",
+      "organizer": "Asiexpo",
+      "website": "https://www.visiterlyon.com/sortir/l-agenda/foires-et-salons/japan-touch-haru-geek-touch",
+      "source_url": "https://www.visiterlyon.com/sortir/l-agenda/foires-et-salons/japan-touch-haru-geek-touch",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "mang-azur-2027",
+      "title": "Mang’Azur 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-04-24",
+      "date_end": "2027-04-25",
+      "location_city": "Toulon",
+      "location_country": "France",
+      "location_name": "Palais des Congrès Neptune",
+      "location_address": "",
+      "description": "Festival autour des cultures japonaise et asiatique, avec cosplay, jeux vidéo et animations.",
+      "price": "Voir le site officiel",
+      "organizer": "Mang’Azur",
+      "website": "https://www.mangazur.fr/",
+      "source_url": "https://www.mangazur.fr/",
+      "verified_at": "2026-12-13"
     },
     {
       "id": "comic-con-brussels-2027",
@@ -2014,6 +2205,26 @@
       "guests_complete": false
     },
     {
+      "id": "octogones-2027",
+      "title": "OctoGônes 17 — 2027",
+      "category": "geek",
+      "tags": [
+        "geek"
+      ],
+      "date_start": "2027-05-14",
+      "date_end": "2027-05-16",
+      "location_city": "Chassieu",
+      "location_country": "France",
+      "location_name": "Eurexpo Lyon",
+      "location_address": "Boulevard de l’Europe, 69680 Chassieu",
+      "description": "Convention du jeu et de l’imaginaire : jeux de société, jeux de rôle et pôle jeu vidéo ouvert aux créations indépendantes.",
+      "price": "Billetterie à venir",
+      "organizer": "FAJIRA",
+      "website": "https://www.octogones.org/",
+      "source_url": "https://www.octogones.org/infos-pratiques",
+      "verified_at": "2026-12-13"
+    },
+    {
       "id": "comic-con-czech-republic-2027",
       "title": "Comic Con Czech Republic 2027",
       "category": "geek",
@@ -2076,6 +2287,28 @@
       "verified_at": "2026-11-19"
     },
     {
+      "id": "bordeaux-geekfest-2027",
+      "title": "Bordeaux Geekfest 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-05-15",
+      "date_end": "2027-05-16",
+      "location_city": "Bordeaux",
+      "location_country": "France",
+      "location_name": "Parc des Expositions de Bordeaux",
+      "location_address": "",
+      "description": "Festival de pop culture, cosplay et jeux vidéo.",
+      "price": "Prévente adulte jusqu’au 31 mars : 18 € la journée, 25 € les 2 jours.",
+      "organizer": "Bordeaux Geekfest",
+      "website": "https://bordeauxgeekfest.com/",
+      "source_url": "https://bordeauxgeekfest.com/infos-pratiques/",
+      "verified_at": "2026-12-13",
+      "ticket_url": "https://bordeauxgeekfest.com/billetterie/"
+    },
+    {
       "id": "geeklife-lorient-2027",
       "title": "Geek Life Lorient 2027",
       "category": "geek",
@@ -2136,13 +2369,34 @@
       "location_city": "Provins",
       "location_name": "Cité médiévale",
       "location_address": "",
-      "description": "Fête médiévale avec artisans, spectacles de rue et défilé costumé.",
+      "description": "42e édition dans la cité médiévale de Provins : artisans, spectacles de rue, danse et défilé costumé.",
       "price": "Voir le site officiel",
       "organizer": "",
       "website": "https://provins-medievales.com/",
       "source_url": "https://provins-medievales.com/",
-      "verified_at": "2026-11-19",
+      "verified_at": "2026-12-13",
       "location_country": "France"
+    },
+    {
+      "id": "dream-it-first-responders-reunion-10-2027",
+      "title": "Dream It — First Responders Reunion 10",
+      "category": "rencontre-acteur",
+      "tags": [
+        "rencontre-acteur"
+      ],
+      "date_start": "2027-06-12",
+      "date_end": "2027-06-13",
+      "location_city": "Paris (région)",
+      "location_country": "France",
+      "location_name": "Lieu à préciser",
+      "location_address": "",
+      "description": "Rencontre avec les acteurs des séries Station 19, Grey’s Anatomy et autres séries de premiers secours.",
+      "price": "Voir le site officiel",
+      "organizer": "Dream It Conventions",
+      "website": "https://www.dreamit-conventions.com/event-details/first-responders-reunion-10",
+      "source_url": "https://www.dreamit-conventions.com/event-details/first-responders-reunion-10",
+      "verified_at": "2026-12-13",
+      "ticket_url": "https://www.dreamit-conventions.com/event-details/first-responders-reunion-10"
     },
     {
       "id": "german-stranger-con-2027",
@@ -2186,6 +2440,28 @@
       "verified_at": "2026-11-19"
     },
     {
+      "id": "japan-tours-festival-2027",
+      "title": "Japan Tours Festival 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-07-02",
+      "date_end": "2027-07-04",
+      "location_city": "Tours",
+      "location_country": "France",
+      "location_name": "Parc des Expositions de Tours",
+      "location_address": "",
+      "description": "Festival autour du Japon et de la pop culture, avec animations, invités et finale de la Coupe de France de Cosplay.",
+      "price": "Voir le site officiel",
+      "organizer": "Japan Tours Festival",
+      "website": "https://www.japantoursfestival.com/",
+      "source_url": "https://www.japantoursfestival.com/actualites/ouverture-de-la-billetterie-2027",
+      "verified_at": "2026-12-13",
+      "ticket_url": "https://www.japantoursfestival.com/actualites/ouverture-de-la-billetterie-2027"
+    },
+    {
       "id": "german-saga-con-2027",
       "title": "German Saga Con 2027",
       "category": "rencontre-acteur",
@@ -2222,9 +2498,10 @@
       "price": "Voir le site officiel",
       "organizer": "",
       "website": "https://paris.japan-expo.com/fr",
-      "source_url": "https://paris.japan-expo.com/fr/dates-horaires-acces",
-      "verified_at": "2026-11-19",
-      "location_country": "France"
+      "source_url": "https://paris.japan-expo.com/fr/lancement_billetterie",
+      "verified_at": "2026-12-13",
+      "location_country": "France",
+      "ticket_url": "https://paris.japan-expo.com/fr/lancement_billetterie"
     },
     {
       "id": "comic-con-manchester-2027",
@@ -2266,6 +2543,26 @@
       "website": "https://www.spectaculum.de/?lan=english",
       "source_url": "https://www.spectaculum.de/?lan=english",
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "fete-remparts-dinan-2027",
+      "title": "Fête des Remparts de Dinan 2027",
+      "category": "medieval",
+      "tags": [
+        "medieval"
+      ],
+      "date_start": "2027-07-24",
+      "date_end": "2027-07-25",
+      "location_city": "Dinan",
+      "location_country": "France",
+      "location_name": "Centre historique",
+      "location_address": "",
+      "description": "Festival médiéval avec reconstitutions, marché artisanal, ateliers et spectacles.",
+      "price": "Voir le site officiel",
+      "organizer": "Fête des Remparts",
+      "website": "https://www.fete-remparts-dinan.com/accueil/",
+      "source_url": "https://www.fete-remparts-dinan.com/accueil/",
+      "verified_at": "2026-12-13"
     },
     {
       "id": "mcm-birmingham-comic-con-2027",
@@ -2459,6 +2756,110 @@
       }
     },
     {
+      "id": "dream-it-welcome-multiverse-dc-2027",
+      "title": "Dream It — Welcome To The Multiverse : DC",
+      "category": "rencontre-acteur",
+      "tags": [
+        "rencontre-acteur"
+      ],
+      "date_start": "2027-09-11",
+      "date_end": "2027-09-12",
+      "location_city": "Paris (région)",
+      "location_country": "France",
+      "location_name": "Lieu à préciser",
+      "location_address": "",
+      "description": "Convention de rencontres autour des héros de DC Comics.",
+      "price": "Voir le site officiel",
+      "organizer": "Dream It Conventions",
+      "website": "https://www.dreamit-conventions.com/event-details/welcome-to-the-multiverse-dc",
+      "source_url": "https://www.dreamit-conventions.com/event-details/welcome-to-the-multiverse-dc",
+      "verified_at": "2026-12-13",
+      "ticket_url": "https://www.dreamit-conventions.com/event-details/welcome-to-the-multiverse-dc"
+    },
+    {
+      "id": "roi-de-loiseau-2027",
+      "title": "Fêtes Renaissance du Roi de l’Oiseau 2027",
+      "category": "medieval",
+      "tags": [
+        "medieval"
+      ],
+      "date_start": "2027-09-15",
+      "date_end": "2027-09-19",
+      "location_city": "Le Puy-en-Velay",
+      "location_country": "France",
+      "location_name": "Haute-ville",
+      "location_address": "",
+      "description": "Fêtes historiques autour de la Renaissance : costumes, marché d’époque, musique et spectacles de rue.",
+      "price": "Voir le site officiel",
+      "organizer": "Roi de l’Oiseau",
+      "website": "https://www.roideloiseau.com/",
+      "source_url": "https://www.roideloiseau.com/",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "starfury-ascension-stargate-2027",
+      "title": "Starfury: Ascension — Stargate 2027",
+      "category": "rencontre-acteur",
+      "tags": [
+        "rencontre-acteur",
+        "geek"
+      ],
+      "date_start": "2027-09-17",
+      "date_end": "2027-09-19",
+      "location_city": "Birmingham",
+      "location_country": "Royaume-Uni",
+      "location_name": "Hilton Birmingham Metropole",
+      "location_address": "",
+      "description": "Convention dédiée à Stargate : rencontres, conférences, séances photo et dédicaces.",
+      "price": "Pass week-end : 135 £ (standard) ou 285 £ (Gold).",
+      "organizer": "Starfury Conventions",
+      "website": "https://www.starfury.co.uk/events/ascension/",
+      "source_url": "https://www.starfury.co.uk/events/ascension/",
+      "verified_at": "2026-12-13",
+      "ticket_url": "https://www.starfury.co.uk/events/ascension/"
+    },
+    {
+      "id": "cidre-et-dragon-2027",
+      "title": "Cidre & Dragon 2027",
+      "category": "medieval",
+      "tags": [
+        "medieval",
+        "cosplay"
+      ],
+      "date_start": "2027-09-18",
+      "date_end": "2027-09-19",
+      "location_city": "Merville-Franceville-Plage",
+      "location_country": "France",
+      "location_name": "Merville-Franceville-Plage",
+      "location_address": "",
+      "description": "Festival de l’imaginaire avec marché, costumes et animations autour de la fantasy.",
+      "price": "Voir le site officiel",
+      "organizer": "Cidre & Dragon",
+      "website": "https://www.cidreetdragon.eu/",
+      "source_url": "https://www.cidreetdragon.eu/",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "eurocon-lisbonne-2027",
+      "title": "EuroCon Lisbonne — Fórum Fantástico 2027",
+      "category": "geek",
+      "tags": [
+        "geek"
+      ],
+      "date_start": "2027-09-23",
+      "date_end": "2027-09-26",
+      "location_city": "Lisbonne",
+      "location_country": "Portugal",
+      "location_name": "Beato Innovation District",
+      "location_address": "",
+      "description": "Convention européenne de science-fiction et de fantasy, associée au Fórum Fantástico.",
+      "price": "Voir le site officiel",
+      "organizer": "Fórum Fantástico",
+      "website": "https://forumfantastico.org/eurocon/",
+      "source_url": "https://forumfantastico.org/eurocon/",
+      "verified_at": "2026-12-13"
+    },
+    {
       "id": "geeklife-laval-2027",
       "title": "Geek Life Laval 2027",
       "category": "geek",
@@ -2574,6 +2975,48 @@
       "website": "https://www.comicconstockholm.se/en/faq/",
       "source_url": "https://www.comicconstockholm.se/en/faq/",
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "comic-con-stuttgart-2027",
+      "title": "CCON Comic Con Stuttgart 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-11-27",
+      "date_end": "2027-11-28",
+      "location_city": "Stuttgart",
+      "location_country": "Allemagne",
+      "location_name": "Messe Stuttgart",
+      "location_address": "",
+      "description": "Comic Con avec invités, cosplay et espace Star Wars consacré aux 50 ans de la saga.",
+      "price": "Vente en ligne à partir du 1er février 2027.",
+      "organizer": "CCON",
+      "website": "https://www.comiccon.de/",
+      "source_url": "https://www.comiccon.de/",
+      "verified_at": "2026-12-13"
+    },
+    {
+      "id": "japan-touch-lyon-2027",
+      "title": "Japan Touch Lyon & Salon de l’Asie 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-11-27",
+      "date_end": "2027-11-28",
+      "location_city": "Chassieu",
+      "location_country": "France",
+      "location_name": "Eurexpo Lyon",
+      "location_address": "Boulevard de l’Europe, 69680 Chassieu",
+      "description": "Festival des cultures asiatiques contemporaines, associé au Salon de l’Asie.",
+      "price": "Voir le site officiel",
+      "organizer": "Asiexpo",
+      "website": "https://japan-touch.com/",
+      "source_url": "https://www.visiterlyon.com/sortir/l-agenda/foires-et-salons/festival-japan-touch-festival-des-cultures-asiatiques-contemporaines",
+      "verified_at": "2026-12-13"
     }
   ],
   "pending_editions": [
@@ -2581,8 +3024,8 @@
       "name": "Yggdrasil Fort Fort Lointain",
       "year": 2027,
       "status": "date_non_confirmee",
-      "source_url": "https://festyggdrasil.fr/",
-      "checked_at": "2026-11-19",
+      "source_url": "https://fort-fort-lointain.festyggdrasil.fr/",
+      "checked_at": "2026-12-13",
       "note": "Aucune date 2027 retrouvée dans le portail consulté."
     },
     {
@@ -2590,32 +3033,40 @@
       "year": 2027,
       "status": "date_non_confirmee",
       "source_url": "https://noeldessorciers.festyggdrasil.fr/infos",
-      "checked_at": "2026-11-19",
+      "checked_at": "2026-12-13",
       "note": "Les deux week-ends publiés concernent 2026."
     },
     {
-      "name": "TGS Toulouse / Montpellier / Pau / Springbreak / Paris Manga",
+      "name": "TGS Toulouse / Montpellier / Pau / Springbreak et Paris Manga automne",
       "year": 2027,
       "status": "date_non_confirmee",
       "source_url": "https://www.rostercon.com/fr/organisme-convention/tgs-evenements",
-      "checked_at": "2026-11-19",
-      "note": "Les éditions 2026 sont documentées ; les dates 2027 restent à vérifier auprès de l’organisateur."
+      "checked_at": "2026-12-13",
+      "note": "Paris Manga du printemps est confirmé par Viparis et figure dans l’agenda. Pas de date 2027 suffisamment confirmée pour les autres éditions."
     },
     {
-      "name": "Dream It — éditions 2027",
+      "name": "Dream It — Welcome To The Multiverse : Marvel",
       "year": 2027,
       "status": "date_non_confirmee",
-      "source_url": "https://www.dreamit-conventions.com/en",
-      "checked_at": "2026-11-19",
-      "note": "Aucune date 2027 sur le calendrier officiel consulté. Les annonces sociales doivent encore être recoupées."
+      "source_url": "https://www.dreamit-conventions.com/evenements",
+      "checked_at": "2026-12-13",
+      "note": "L’édition Marvel reste sans date ; First Responders Reunion 10 et l’édition DC figurent dans l’agenda."
     },
     {
       "name": "MCM London — automne 2027",
       "year": 2027,
       "status": "date_non_confirmee",
       "source_url": "https://www.mcmcomiccon.com/london/en-us/help/faqs.html",
-      "checked_at": "2026-11-19",
-      "note": "Sources contradictoires : FAQ 24–26 octobre, annonce sociale 22–24 octobre. À résoudre avant intégration."
+      "checked_at": "2026-12-13",
+      "note": "Le portail de l’organisateur annonce le 22–24 octobre, mais sa FAQ affiche toujours le 24–26 octobre. Dates à recouper avant publication."
+    },
+    {
+      "name": "Indie Game Lyon #8",
+      "year": 2027,
+      "status": "date_non_confirmee",
+      "source_url": "https://www.indiegamelyon.com/",
+      "checked_at": "2026-12-13",
+      "note": "Mai 2027 annoncé au CCVA de Villeurbanne ; dates précises à venir."
     }
   ]
 }
