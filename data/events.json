@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "scope": "Europe",
   "note": "Catalogue européen 2026–2027 non exhaustif, fondé sur les dates publiées. Les éditions sans dates confirmées sont suivies séparément et ne figurent pas dans l’agenda.",
   "events": [
@@ -1192,6 +1192,43 @@
       "source_url": "https://japanmangawave.com/",
       "verified_at": "2026-11-19",
       "location_country": "France"
+    },
+    {
+      "id": "sci-fi-universe-2027",
+      "title": "Sci-Fi Universe 2027",
+      "category": "rencontre-acteur",
+      "tags": [
+        "rencontre-acteur",
+        "geek"
+      ],
+      "date_start": "2027-01-16",
+      "date_end": "2027-01-17",
+      "location_city": "Peschiera del Garda",
+      "location_country": "Italie",
+      "location_name": "Parc Hotel",
+      "location_address": "Via Coppo 2, 37019 Peschiera del Garda",
+      "description": "Convention italienne de science-fiction et d’astronomie, avec Torri Higginson (Elizabeth Weir dans Stargate Atlantis) annoncée les deux jours. Inscription en ligne, dans la limite des places disponibles.",
+      "price": "Voir le formulaire officiel",
+      "organizer": "Stargate Fanclub Italia",
+      "website": "https://scifiuniverse.it/",
+      "source_url": "https://scifiuniverse.it/",
+      "verified_at": "2026-12-14",
+      "ticket_url": "https://scifiuniverse.it/partecipa/",
+      "guests": [
+        {
+          "name": "Torri Higginson",
+          "known_for": "Stargate Atlantis",
+          "days": [
+            "2027-01-16",
+            "2027-01-17"
+          ],
+          "source_url": "https://scifiuniverse.it/2026/10/21/torri-higginson-ospite-internazionale-della-sci-fi-universe-2027/",
+          "verified_at": "2026-12-14"
+        }
+      ],
+      "guests_source_url": "https://scifiuniverse.it/2026/10/21/torri-higginson-ospite-internazionale-della-sci-fi-universe-2027/",
+      "guests_verified_at": "2026-12-14",
+      "guests_complete": false
     },
     {
       "id": "stranger-fan-meet-9-ultimate-edition-2027",
@@ -2906,6 +2943,83 @@
       "website": "https://www.spectaculum.de/?lan=english",
       "source_url": "https://www.spectaculum.de/?lan=english",
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "fedcon-beyond-2027",
+      "title": "FedCon Beyond 2027",
+      "category": "rencontre-acteur",
+      "tags": [
+        "rencontre-acteur",
+        "geek"
+      ],
+      "date_start": "2027-10-02",
+      "date_end": "2027-10-03",
+      "location_city": "Bonn",
+      "location_country": "Allemagne",
+      "location_name": "Maritim Hotel Bonn",
+      "location_address": "Kurt-Georg-Kiesinger-Allee 1, 53175 Bonn",
+      "description": "Convention de science-fiction distincte de la FedCon de mai. Richard Dean Anderson, Amanda Tapping et Michael Shanks sont annoncés les deux jours. Photos et dédicaces en supplément.",
+      "price": "Voir la billetterie officielle",
+      "organizer": "FedCon",
+      "website": "https://www.fedcon-beyond.de/en/",
+      "source_url": "https://www.fedcon-beyond.de/en/",
+      "verified_at": "2026-12-14",
+      "ticket_url": "https://shop.paylogic.com/23dd798360ed4d0ca62ff3dc2cfb2b84/tickets",
+      "guests": [
+        {
+          "name": "Richard Dean Anderson",
+          "known_for": "Stargate SG-1",
+          "days": [
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "source_url": "https://www.fedcon-beyond.de/en/highlights/starguests/richard-dean-anderson/",
+          "verified_at": "2026-12-14"
+        },
+        {
+          "name": "Amanda Tapping",
+          "known_for": "Stargate SG-1",
+          "days": [
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "source_url": "https://www.fedcon-beyond.de/en/highlights/starguests/amanda-tapping/",
+          "verified_at": "2026-12-14"
+        },
+        {
+          "name": "Michael Shanks",
+          "known_for": "Stargate SG-1",
+          "days": [
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "source_url": "https://www.fedcon-beyond.de/en/highlights/starguests/michael-shanks/",
+          "verified_at": "2026-12-14"
+        },
+        {
+          "name": "Alan Tudyk",
+          "known_for": "Firefly, Resident Alien",
+          "days": [
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "source_url": "https://www.fedcon-beyond.de/en/highlights/starguests/alan-tudyk/",
+          "verified_at": "2026-12-14"
+        },
+        {
+          "name": "Robert Duncan McNeill",
+          "known_for": "Star Trek: Voyager",
+          "days": [
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "source_url": "https://www.fedcon-beyond.de/en/highlights/starguests/robert-duncan-mcneill/",
+          "verified_at": "2026-12-14"
+        }
+      ],
+      "guests_source_url": "https://www.fedcon-beyond.de/en/highlights/starguests/",
+      "guests_verified_at": "2026-12-14",
+      "guests_complete": false
     },
     {
       "id": "geeklife-caen-2027",
