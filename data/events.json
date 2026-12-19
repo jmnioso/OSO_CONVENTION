@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-19",
   "scope": "Europe",
   "note": "Catalogue européen 2026–2027 non exhaustif, fondé sur les dates publiées. Les éditions sans dates confirmées sont suivies séparément et ne figurent pas dans l’agenda.",
   "events": [
@@ -1271,6 +1271,48 @@
       "verified_at": "2026-12-13"
     },
     {
+      "id": "japan-multiverse-albi-2027",
+      "title": "Japan Multiverse Albi 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-31",
+      "location_city": "Albi",
+      "location_country": "France",
+      "location_name": "Parc Expo Albi",
+      "location_address": "",
+      "description": "Salon manga, anime et culture pop japonaise, avec cosplay et créateurs.",
+      "price": "Voir le site officiel",
+      "organizer": "Japan Multicon",
+      "website": "https://japanmulticon.com/japan-multiverse/albi-2",
+      "source_url": "https://japanmulticon.com/japan-multiverse/albi-2",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "yamato-manga-fest-carmaux-2027",
+      "title": "Yamato Manga Fest Carmaux 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-31",
+      "location_city": "Carmaux",
+      "location_country": "France",
+      "location_name": "Salle François Mitterrand",
+      "location_address": "75 avenue Jean Jaurès, 81400 Carmaux",
+      "description": "Salon manga et culture japonaise avec cosplay, exposants et animations.",
+      "price": "Voir le site officiel",
+      "organizer": "Manga Dream",
+      "website": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-carmaux-30-31-janvier-2027/",
+      "source_url": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-carmaux-30-31-janvier-2027/",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "geeklife-limoges-2027",
       "title": "Geek Life Limoges 2027",
       "category": "geek",
@@ -1364,6 +1406,27 @@
       "ticket_url": "https://www.geek-days.com/e/rennes"
     },
     {
+      "id": "avignon-geek-expo-2027",
+      "title": "Avignon Geek Expo 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-02-06",
+      "date_end": "2027-02-07",
+      "location_city": "Avignon",
+      "location_country": "France",
+      "location_name": "Parc des Expositions d’Avignon",
+      "location_address": "",
+      "description": "Dixième édition du salon pop culture : cosplay, invités, jeux et expositions.",
+      "price": "Voir le site officiel",
+      "organizer": "",
+      "website": "https://www.geekexpoavignon.fr/",
+      "source_url": "https://www.geekexpoavignon.fr/",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "japan-impact-2027",
       "title": "Japan Impact 2027",
       "category": "geek",
@@ -1413,6 +1476,27 @@
       }
     },
     {
+      "id": "kobayashi-geek-fest-oraison-2027",
+      "title": "Kobayashi Geek Fest 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-02-19",
+      "date_end": "2027-02-21",
+      "location_city": "Oraison",
+      "location_country": "France",
+      "location_name": "Salle de l’Éden",
+      "location_address": "Rue Henri Arnoux, 04700 Oraison",
+      "description": "Première édition autour du manga, du jeu vidéo et du cosplay. Soirée d’ouverture le vendredi ; salon le samedi et le dimanche.",
+      "price": "Voir le site officiel",
+      "organizer": "Kobayashi Events",
+      "website": "https://kobayashievents.com/",
+      "source_url": "https://www.tourisme-alpes-haute-provence.com/agenda/8070397_foire-ou-salon-oraison-kobayashi-geek-festival-oraison/",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "jmw-mulhouse-2027",
       "title": "Japan Manga Wave Mulhouse 2027",
       "category": "cosplay",
@@ -1460,6 +1544,27 @@
         "alt": "Affiche Normannia 2027"
       },
       "ticket_url": "https://ticketevent.fr/nor27/public-1"
+    },
+    {
+      "id": "yamato-manga-fest-perigueux-2027",
+      "title": "Yamato Manga Fest Périgueux 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-02-20",
+      "date_end": "2027-02-21",
+      "location_city": "Périgueux",
+      "location_country": "France",
+      "location_name": "Filature de l’Isle",
+      "location_address": "15 chemin des Feutres du Toulon, 24000 Périgueux",
+      "description": "Salon manga et culture japonaise avec cosplay, exposants et animations.",
+      "price": "Voir le site officiel",
+      "organizer": "Manga Dream",
+      "website": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-20-21-fevrier-2027-perigueux-24/",
+      "source_url": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-20-21-fevrier-2027-perigueux-24/",
+      "verified_at": "2026-12-19"
     },
     {
       "id": "german-rookie-con-2027",
@@ -1567,6 +1672,27 @@
       "guests_complete": false
     },
     {
+      "id": "yamato-manga-fest-lure-2027",
+      "title": "Yamato Manga Fest Lure 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-02-27",
+      "date_end": "2027-02-28",
+      "location_city": "Lure",
+      "location_country": "France",
+      "location_name": "Espace du Sapeur",
+      "location_address": "Rue du Dr Deubel, 70200 Lure",
+      "description": "Salon manga et culture japonaise avec cosplay, exposants et animations.",
+      "price": "Voir le site officiel",
+      "organizer": "Manga Dream",
+      "website": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-27-28-fevrier-2026-lure-70/",
+      "source_url": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-27-28-fevrier-2026-lure-70/",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "made-in-asia-bruxelles-printemps-2027",
       "title": "Made in Asia Bruxelles (printemps) 2027",
       "category": "geek",
@@ -1638,12 +1764,33 @@
       "location_country": "France",
       "location_name": "Eurexpo Lyon",
       "location_address": "Boulevard de l’Europe, 69680 Chassieu",
-      "description": "Festival de l’imaginaire à la Cité des 1000 Dragons, avec spectacles, concerts, artisans et costumes.",
+      "description": "Chapitre VIII : La Grande Fête du Roi Pirate. Festival de l’imaginaire avec un galion de 40 mètres, une chasse au trésor et des univers en costumes.",
       "price": "Voir le site officiel",
       "organizer": "Yggdrasil",
       "website": "https://www.indoor.festyggdrasil.fr/",
-      "source_url": "https://www.indoor.festyggdrasil.fr/",
-      "verified_at": "2026-12-13"
+      "source_url": "https://mars.festyggdrasil.fr/",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "sakura-pop-contrexeville-2027",
+      "title": "Sakura Pop Contrexéville 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-03-06",
+      "date_end": "2027-03-07",
+      "location_city": "Contrexéville",
+      "location_country": "France",
+      "location_name": "Espace Andrée Chedid",
+      "location_address": "123 rue Jean Moulin, 88140 Contrexéville",
+      "description": "Salon manga et culture japonaise avec cosplay, exposants et animations.",
+      "price": "Voir le site officiel",
+      "organizer": "Manga Dream",
+      "website": "https://www.yamatomangafest.fr/evenement/sakura-pop-contrexeville-06-07-mars-2027-88/",
+      "source_url": "https://www.yamatomangafest.fr/evenement/sakura-pop-contrexeville-06-07-mars-2027-88/",
+      "verified_at": "2026-12-19"
     },
     {
       "id": "jmw-la-roche-sur-foron-2027",
@@ -1735,6 +1882,27 @@
       "website": "https://www.parismanga.fr/",
       "source_url": "https://explore.viparis.com/en/news-events/events/paris-manga-et-sci-fi-show-by-tgs",
       "verified_at": "2026-12-13"
+    },
+    {
+      "id": "clermont-geek-convention-2027",
+      "title": "Clermont Geek Convention 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-03-20",
+      "date_end": "2027-03-21",
+      "location_city": "Cournon-d’Auvergne",
+      "location_country": "France",
+      "location_name": "Grande Halle d’Auvergne",
+      "location_address": "",
+      "description": "Convention de pop culture mêlant manga, jeu vidéo, cosplay, comics et science-fiction.",
+      "price": "Voir le site officiel",
+      "organizer": "",
+      "website": "https://www.clermontgeek.com/",
+      "source_url": "https://www.clermontgeek.com/content/la-clermont-geek-convention",
+      "verified_at": "2026-12-19"
     },
     {
       "id": "polymanga-2027",
@@ -1945,6 +2113,48 @@
       "verified_at": "2026-11-19"
     },
     {
+      "id": "play-azur-festival-2027",
+      "title": "Play Azur Festival 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-04-17",
+      "date_end": "2027-04-18",
+      "location_city": "Nice",
+      "location_country": "France",
+      "location_name": "Palais des Expositions de Nice",
+      "location_address": "",
+      "description": "Dixième édition du festival geek, avec cosplay, pop culture et un espace consacré aux cartes à collectionner.",
+      "price": "Voir le site officiel",
+      "organizer": "",
+      "website": "https://playazur.fr/",
+      "source_url": "https://playazur.fr/",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "mang-arras-festival-2027",
+      "title": "The Mang’Arras Festival 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-04-17",
+      "date_end": "2027-04-18",
+      "location_city": "Saint-Laurent-Blangy",
+      "location_country": "France",
+      "location_name": "Artois Expo",
+      "location_address": "50 avenue Roger Salengro, 62223 Saint-Laurent-Blangy",
+      "description": "Cinquième édition du festival consacré au manga, au cosplay et au jeu vidéo.",
+      "price": "Voir le site officiel",
+      "organizer": "",
+      "website": "https://www.manga-arras.fr/",
+      "source_url": "https://www.manga-arras.fr/faq/",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "austria-comic-con-2027",
       "title": "Austria Comic Con 2027",
       "category": "geek",
@@ -2070,6 +2280,47 @@
       "verified_at": "2026-12-13"
     },
     {
+      "id": "seigneuriales-de-coucy-2027",
+      "title": "Les Seigneuriales de Coucy 2027",
+      "category": "medieval",
+      "tags": [
+        "medieval"
+      ],
+      "date_start": "2027-04-24",
+      "date_end": "2027-04-25",
+      "location_city": "Coucy-le-Château-Auffrique",
+      "location_country": "France",
+      "location_name": "Ville haute de Coucy",
+      "location_address": "",
+      "description": "Foire médiévale avec marché, campements, reconstitution et animations, pour les 20 ans de l’événement.",
+      "price": "Entrée libre pour le marché et les campements",
+      "organizer": "AMVCC",
+      "website": "https://www.amvcc.com/spectacles-animations/les-seigneuriales-de-coucy/",
+      "source_url": "https://www.amvcc.com/spectacles-animations/espace-marchands/",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "ycon-garden-party-2027",
+      "title": "Y/CON Garden Party 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-04-24",
+      "date_end": "2027-04-25",
+      "location_city": "Montreuil",
+      "location_country": "France",
+      "location_name": "Paris Montreuil Expo",
+      "location_address": "",
+      "description": "Deuxième édition de la convention consacrée aux homo-fictions, avec créateurs, cosplay et ateliers.",
+      "price": "Voir le site officiel",
+      "organizer": "",
+      "website": "https://y-con-france.com/ycon-garden-party/",
+      "source_url": "https://y-con-france.com/wp-content/uploads/2026/09/Informations-Independants-YCON-GP-2027-2.pdf#page=1",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "comic-con-brussels-2027",
       "title": "Comic Con Brussels 2027",
       "category": "geek",
@@ -2089,6 +2340,27 @@
       "website": "https://comicconbrussels.com/en/info-v2-en/",
       "source_url": "https://comicconbrussels.com/en/info-v2-en/",
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "sakura-pop-lucon-2027",
+      "title": "Sakura Pop Luçon 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-05-01",
+      "date_end": "2027-05-02",
+      "location_city": "Luçon",
+      "location_country": "France",
+      "location_name": "Salle Plaisance",
+      "location_address": "Plaine du Sourdy, 85400 Luçon",
+      "description": "Salon manga et culture japonaise avec cosplay, exposants et animations.",
+      "price": "Voir le site officiel",
+      "organizer": "Manga Dream",
+      "website": "https://www.yamatomangafest.fr/evenement/sakura-pop-lucon-1-2-mai-2027-85/",
+      "source_url": "https://www.yamatomangafest.fr/evenement/sakura-pop-lucon-1-2-mai-2027-85/",
+      "verified_at": "2026-12-19"
     },
     {
       "id": "mps-rastede-2027",
@@ -2346,6 +2618,48 @@
       "ticket_url": "https://bordeauxgeekfest.com/billetterie/"
     },
     {
+      "id": "salon-fantastique-japan-party-2027",
+      "title": "Salon Fantastique & Japan Party 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "medieval",
+        "cosplay"
+      ],
+      "date_start": "2027-05-15",
+      "date_end": "2027-05-17",
+      "location_city": "Paris",
+      "location_country": "France",
+      "location_name": "Parc Floral de Paris",
+      "location_address": "",
+      "description": "Deux salons réunis autour de la fantasy, de la culture japonaise, du jeu vidéo et du cosplay.",
+      "price": "Voir le site officiel",
+      "organizer": "Imagin’Con Expo & Live",
+      "website": "https://event.imagin-con.org/",
+      "source_url": "https://event.imagin-con.org/",
+      "verified_at": "2026-12-19"
+    },
+    {
+      "id": "indie-game-lyon-2027",
+      "title": "Indie Game Lyon #8 2027",
+      "category": "geek",
+      "tags": [
+        "geek"
+      ],
+      "date_start": "2027-05-21",
+      "date_end": "2027-05-22",
+      "location_city": "Villeurbanne",
+      "location_country": "France",
+      "location_name": "CCVA de Villeurbanne",
+      "location_address": "234 cours Émile-Zola, 69100 Villeurbanne",
+      "description": "Salon du jeu vidéo indépendant avec stands et animations. Vendredi de 18 h 30 à 23 h ; samedi de 14 h à 23 h.",
+      "price": "Prix libre",
+      "organizer": "Quick Time Events",
+      "website": "https://www.indiegamelyon.com/",
+      "source_url": "https://www.indiegamelyon.com/",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "geeklife-lorient-2027",
       "title": "Geek Life Lorient 2027",
       "category": "geek",
@@ -2372,6 +2686,27 @@
         "alt": "Public du festival Geek Life — photographie d’ambiance",
         "kind": "ambiance"
       }
+    },
+    {
+      "id": "yamato-manga-fest-paray-le-monial-2027",
+      "title": "Yamato Manga Fest Paray-le-Monial 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-05-22",
+      "date_end": "2027-05-23",
+      "location_city": "Paray-le-Monial",
+      "location_country": "France",
+      "location_name": "Centre associatif Parodien",
+      "location_address": "",
+      "description": "Salon manga et culture japonaise avec cosplay, exposants et animations.",
+      "price": "Voir le site officiel",
+      "organizer": "Manga Dream",
+      "website": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-22-23-mai-2027-paray-le-monial-71/",
+      "source_url": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-22-23-mai-2027-paray-le-monial-71/",
+      "verified_at": "2026-12-19"
     },
     {
       "id": "mcm-london-comic-con-printemps-2027",
@@ -2413,6 +2748,27 @@
       "source_url": "https://provins-medievales.com/",
       "verified_at": "2026-12-13",
       "location_country": "France"
+    },
+    {
+      "id": "herofestival-grenoble-2027",
+      "title": "HeroFestival Grenoble 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-06-05",
+      "date_end": "2027-06-06",
+      "location_city": "Grenoble",
+      "location_country": "France",
+      "location_name": "Alpexpo",
+      "location_address": "",
+      "description": "Épisode 9 : festival de pop culture autour du manga, des comics, du jeu vidéo et du cosplay.",
+      "price": "Voir le site officiel",
+      "organizer": "",
+      "website": "https://www.herofestival.fr/",
+      "source_url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/herofestival-grenoble-episode-9-8082506/",
+      "verified_at": "2026-12-19"
     },
     {
       "id": "dream-it-first-responders-reunion-10-2027",
@@ -2475,6 +2831,27 @@
       "website": "https://www.dutchcomiccon.com/info/",
       "source_url": "https://www.dutchcomiccon.com/info/",
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "yamato-manga-fest-argenton-sur-creuse-2027",
+      "title": "Yamato Manga Fest Argenton-sur-Creuse 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-06-19",
+      "date_end": "2027-06-20",
+      "location_city": "Argenton-sur-Creuse",
+      "location_country": "France",
+      "location_name": "Espace Juliette Gréco",
+      "location_address": "Rue de la Grenouille, 36200 Argenton-sur-Creuse",
+      "description": "Salon manga et culture japonaise avec cosplay, exposants et animations.",
+      "price": "Voir le site officiel",
+      "organizer": "Manga Dream",
+      "website": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-argenton-sur-creuse-19-20-juin-2027/",
+      "source_url": "https://www.yamatomangafest.fr/evenement/yamato-manga-fest-argenton-sur-creuse-19-20-juin-2027/",
+      "verified_at": "2026-12-19"
     },
     {
       "id": "japan-tours-festival-2027",
@@ -2814,6 +3191,26 @@
       "ticket_url": "https://www.dreamit-conventions.com/event-details/welcome-to-the-multiverse-dc"
     },
     {
+      "id": "cosmic-comics-convention-2027",
+      "title": "Cosmic Comics Convention 2027",
+      "category": "geek",
+      "tags": [
+        "geek"
+      ],
+      "date_start": "2027-09-11",
+      "date_end": "2027-09-12",
+      "location_city": "Montreuil",
+      "location_country": "France",
+      "location_name": "Paris Montreuil Expo",
+      "location_address": "128 rue de Paris, 93100 Montreuil",
+      "description": "Première édition d’un salon consacré aux comics, à la bande dessinée et à la science-fiction.",
+      "price": "Voir le site officiel",
+      "organizer": "MEV EVENT",
+      "website": "https://www.billetweb.fr/cosmic-comics-convention",
+      "source_url": "https://www.billetweb.fr/cosmic-comics-convention",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "roi-de-loiseau-2027",
       "title": "Fêtes Renaissance du Roi de l’Oiseau 2027",
       "category": "medieval",
@@ -3022,6 +3419,27 @@
       "guests_complete": false
     },
     {
+      "id": "zurich-pop-con-2027",
+      "title": "Zurich Pop Con & Game Show 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-10-02",
+      "date_end": "2027-10-03",
+      "location_city": "Zurich",
+      "location_country": "Suisse",
+      "location_name": "Messe Zürich",
+      "location_address": "",
+      "description": "Dixième anniversaire du salon suisse dédié à la pop culture, au jeu vidéo et au cosplay.",
+      "price": "Voir le site officiel",
+      "organizer": "",
+      "website": "https://www.zurichpopcon.ch/fr",
+      "source_url": "https://www.zurichpopcon.ch/fr",
+      "verified_at": "2026-12-19"
+    },
+    {
       "id": "geeklife-caen-2027",
       "title": "Geek Life Caen 2027",
       "category": "geek",
@@ -3068,6 +3486,27 @@
       "website": "https://www.people-convention.com/",
       "source_url": "https://www.people-convention.com/",
       "verified_at": "2026-11-19"
+    },
+    {
+      "id": "lucca-comics-games-2027",
+      "title": "Lucca Comics & Games 2027",
+      "category": "geek",
+      "tags": [
+        "geek",
+        "cosplay"
+      ],
+      "date_start": "2027-10-28",
+      "date_end": "2027-11-01",
+      "location_city": "Lucques",
+      "location_country": "Italie",
+      "location_name": "Centre historique de Lucques",
+      "location_address": "",
+      "description": "Festival de bande dessinée, de jeux et de culture populaire dans la ville historique de Lucques.",
+      "price": "Voir le site officiel",
+      "organizer": "",
+      "website": "https://www.luccacomicsandgames.com/",
+      "source_url": "https://www.luccacomicsandgames.com/wp-content/uploads/2026/11/01.11.2026_LCG-DIAMOND-EDITION-COMES-TO-A-CLOSE.pdf#page=1",
+      "verified_at": "2026-12-19"
     },
     {
       "id": "comic-con-stockholm-hiver-2027",
@@ -3173,14 +3612,6 @@
       "source_url": "https://www.mcmcomiccon.com/london/en-us/help/faqs.html",
       "checked_at": "2026-12-13",
       "note": "Le portail de l’organisateur annonce le 22–24 octobre, mais sa FAQ affiche toujours le 24–26 octobre. Dates à recouper avant publication."
-    },
-    {
-      "name": "Indie Game Lyon #8",
-      "year": 2027,
-      "status": "date_non_confirmee",
-      "source_url": "https://www.indiegamelyon.com/",
-      "checked_at": "2026-12-13",
-      "note": "Mai 2027 annoncé au CCVA de Villeurbanne ; dates précises à venir."
     }
   ]
 }
