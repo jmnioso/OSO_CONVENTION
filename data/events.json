@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "scope": "Europe",
   "note": "Catalogue européen 2026–2027 non exhaustif, fondé sur les dates publiées. Les éditions sans dates confirmées sont suivies séparément et ne figurent pas dans l’agenda.",
   "events": [
@@ -1229,26 +1229,6 @@
       "guests_source_url": "https://scifiuniverse.it/2026/10/21/torri-higginson-ospite-internazionale-della-sci-fi-universe-2027/",
       "guests_verified_at": "2026-12-14",
       "guests_complete": false
-    },
-    {
-      "id": "stranger-fan-meet-9-ultimate-edition-2027",
-      "title": "Stranger Fan Meet 9 — Ultimate Edition 2027",
-      "category": "rencontre-acteur",
-      "tags": [
-        "rencontre-acteur"
-      ],
-      "date_start": "2027-01-23",
-      "date_end": "2027-01-24",
-      "location_city": "Villepinte",
-      "location_country": "France",
-      "location_name": "",
-      "location_address": "",
-      "description": "Convention de rencontres avec des acteurs de films et séries.",
-      "price": "Voir le site officiel",
-      "organizer": "People Conventions",
-      "website": "https://www.people-convention.com/",
-      "source_url": "https://www.people-convention.com/",
-      "verified_at": "2026-11-19"
     },
     {
       "id": "angouleme-bd-2027",
@@ -2769,6 +2749,26 @@
       "website": "https://www.herofestival.fr/",
       "source_url": "https://www.grenoble-tourisme.com/fr/catalogue/detail/herofestival-grenoble-episode-9-8082506/",
       "verified_at": "2026-12-19"
+    },
+    {
+      "id": "stranger-fan-meet-9-ultimate-edition-2027",
+      "title": "Stranger Fan Meet 9 — Ultimate Edition 2027",
+      "category": "rencontre-acteur",
+      "tags": [
+        "rencontre-acteur"
+      ],
+      "date_start": "2027-06-05",
+      "date_end": "2027-06-06",
+      "location_city": "Villepinte",
+      "location_country": "France",
+      "location_name": "Parc des Expositions de Villepinte, hall 4",
+      "location_address": "ZAC Paris Nord 2, 93420 Villepinte",
+      "description": "Convention de rencontres avec des acteurs de films et séries.",
+      "price": "Voir le site officiel",
+      "organizer": "People Conventions",
+      "website": "https://www.people-convention.com/event/stranger-fan-meet-9-the-tour-ultimate-edition-2/",
+      "source_url": "https://www.people-convention.com/event/stranger-fan-meet-9-the-tour-ultimate-edition-2/",
+      "verified_at": "2026-12-20"
     },
     {
       "id": "dream-it-first-responders-reunion-10-2027",
